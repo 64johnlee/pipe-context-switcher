@@ -1,0 +1,12 @@
+{
+  "name": "context-switcher",
+  "description": "Save and restore your full work context when switching tasks — open apps, windows, browser tabs, recent files, and an AI summary of what you were doing. Never lose your train of thought again.",
+  "version": "1.0.0",
+  "author": "64johnlee",
+  "crons": [
+    {
+      "path": "/api/cron/autosave",
+      "schedule": "*/15 * * * *"
+    }
+  ]
+}
